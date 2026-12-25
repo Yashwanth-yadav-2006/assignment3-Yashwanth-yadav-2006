@@ -7,7 +7,7 @@ set(CMAKE_C_FLAGS "-pthread")
 set(AUTOTEST_SOURCES
     test/assignment1/Test_hello.c
     test/assignment1/Test_assignment_validate.c
-    ../student-test/assignment2/Test_writer.c
+    ../student-test/assignment1/Test_validate_username.c
     test/assignment3/Test_systemcalls.c
     test/assignment4/Test_threading.c
 )
