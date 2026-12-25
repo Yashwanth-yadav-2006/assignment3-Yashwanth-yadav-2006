@@ -14,6 +14,7 @@ set(AUTOTEST_SOURCES
 
 set(TESTED_SOURCE
     ../examples/autotest-validate/autotest-validate.c
+    ../examples/systemcalls/systemcalls.c
     ../examples/threading/threading.c
 )
 
